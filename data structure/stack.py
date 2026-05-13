@@ -1,0 +1,12 @@
+stack=[]
+stack.append("a")
+stack.append("b")
+stack.append("c")
+stack.append("d")
+print("data inserted in stack")
+print(stack)
+print(stack.pop())
+print(stack.pop())
+print(stack.pop())
+print(stack.pop())
+print("data deleted")

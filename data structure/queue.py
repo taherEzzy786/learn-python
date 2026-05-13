@@ -1,0 +1,10 @@
+queue=[]
+print("perform insertion operation")
+queue.append("a")
+queue.append("b")
+queue.append("c")
+print("data inserted at queue")
+print(queue.pop(0))
+print(queue.pop(0))
+print(queue.pop(0))
+print("data deleted")
